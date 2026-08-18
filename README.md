@@ -5,7 +5,7 @@ SQL Analysis — GTFO Index Portfolio  This analysis identifies the top 15 count
 This database focuses on which countries balance remote work and cost of living the best. With rising worldwide inflation and shifting job market more people are looking to explore remote options abroad. Compared to pre-pandemic levels, remote or hybrid jobs have jumped 30%. This is a massive shift not just in the workforce, but also the mindset of today's worker where 99% of workers say that working from home helps their mental well-being. (https://archieapp.co/blog/remote-work-statistics/)
 
 ## Let's talk data
-This dataset JOINs two datasets from Where to Emigrate. The first focusing on digital nomad visas and the second on cost of living. I also included data on Avg internet speed as that's a big factor for many who work from home. Of this list, I filtered to countries where you can settle in (24+ month stays or have the option to renew). To make your stay even more appealing I also filtered countries where the Avg Cost of living score is under 75. (On a 1-100 scale, the higher the number the more expensive it is to live there.) With the original data, there were multiple cities in every country so I had to AVG the results and SORT BY country in order to remove duplicate countries. 
+This dataset JOINs two datasets from Where to Emigrate. The first focusing on digital nomad visas and the second on cost of living. I also included data on Avg internet speed as that's a big factor for many who work from home. Of this list, I filtered to countries where you can settle in (24+ month stays or have the option to renew). To make your stay even more appealing I also filtered countries where the Avg Cost of living score is under 75. (On a 1-100 scale, the higher the number the more expensive it is to live there.) With the original data, there were multiple cities in every country so I had to AVG the results and GROUP BY country in order to remove duplicate countries. 
 
 ## Sample Results
 
@@ -23,7 +23,7 @@ This dataset JOINs two datasets from Where to Emigrate. The first focusing on di
 
 ## Final Thoughts
 
-When people think about moving abroad, they instantly picture strolling through Western European countries like Spain and Germany. However, when you factor in cost of living, the top countries actual center around South/Central American, Eastern European, and Asian countries.   
+When people think about moving abroad, they instantly picture strolling through Western European countries like Spain and Germany. However, when you factor in cost of living, the top countries actually center around South/Central American, Eastern European, and Asian countries.   
 
 ## License
 
